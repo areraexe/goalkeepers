@@ -181,7 +181,7 @@ export default function AwardsPage() {
               </h2>
               
               <p className="text-gray-400 text-lg leading-relaxed">
-                The Goalkeepers Alliance Kenya awards recognize exceptional talent, consistent performance, 
+                The Goalkeepers Welfare Association Kenya (GWAK) awards recognize exceptional talent, consistent performance, 
                 and significant contributions to goalkeeping in Kenya. These accolades celebrate the dedication 
                 and skill of goalkeepers who inspire the next generation and elevate the standard of the sport.
               </p>

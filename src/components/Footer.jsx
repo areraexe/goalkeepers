@@ -41,13 +41,13 @@ export default function Footer() {
                 {/* <div className="absolute -inset-1 bg-linear-to-r from-orange-500 to-red-500 rounded-full opacity-75 group-hover:opacity-100 blur transition-all duration-300"></div> */}
                 <img
                   src="/logo.png"
-                  alt="Goalkeepers Alliance Logo"
+                  alt="Goalkeepers Welfare Association Kenya (GWAK) Logo"
                   className="relative h-20 w-20 object-contain rounded-full  shadow-orange-500/30"
                 />
               </div>
               <div>
                 <span className="block text-white font-black text-lg bg-linear-to-r from-orange-400 to-red-400 bg-clip-text">
-                  Goalkeepers Alliance
+                  Goalkeepers Welfare Association Kenya (GWAK)
                 </span>
                 <span className="block text-orange-500/60 text-xs font-semibold tracking-wider uppercase">
                   Elite Performance
@@ -146,7 +146,7 @@ export default function Footer() {
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <div className="flex items-center gap-2 text-gray-400 text-sm">
               <Award size={16} className="text-orange-500" />
-              <span>© {currentYear} Goalkeepers Alliance. All rights reserved.</span>
+              <span>© {currentYear} Goalkeepers Welfare Association Kenya (GWAK). All rights reserved.</span>
             </div>
             
             {/* Powered By */}

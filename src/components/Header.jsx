@@ -27,13 +27,13 @@ export default function Header() {
               {/* <div className="absolute -inset-1 bg-linear-to-r from-orange-500 to-red-500 rounded-full opacity-75 group-hover:opacity-100 blur group-hover:blur-md transition-all duration-300"></div> */}
               <img
                 src="/logo.png"
-                alt="Goalkeepers Alliance Logo"
+                alt="Goalkeepers Welfare Association Kenya (GWAK) Logo"
                 className="relative h-20 w-20 object-contain rounded-full   group-hover:scale-110 transition-transform duration-300"
               />
             </div>
             <div className="">
               <span className="block text-white font-black tracking-tight text-xl bg-linear-to-r from-orange-400 to-red-400 bg-clip-text">
-                Goalkeepers Alliance
+                Goalkeepers Welfare Association Kenya (GWAK)
               </span>
               <span className="block text-orange-500/60 text-xs font-semibold tracking-widest uppercase">
                 Elite Performance
@@ -62,7 +62,7 @@ export default function Header() {
               href="/goalkeeper/register"
               className="relative group bg-linear-to-r from-orange-500 to-red-500 text-white px-6 py-3 rounded-xl text-sm font-black hover:shadow-2xl hover:shadow-orange-500/50 transition-all duration-300 hover:scale-105 flex items-center gap-2 overflow-hidden"
             >
-              <span className="relative z-10">Join the Alliance</span>
+              <span className="relative z-10">Join GWAK</span>
               <ChevronRight size={16} className="relative z-10 group-hover:translate-x-1 transition-transform" />
               <div className="absolute inset-0 bg-linear-to-r from-red-500 to-orange-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             </a>
@@ -101,7 +101,7 @@ export default function Header() {
               className="mt-4 bg-linear-to-r from-orange-500 to-red-500 text-white px-6 py-3.5 rounded-xl text-sm font-black text-center hover:shadow-xl hover:shadow-orange-500/50 transition-all duration-300 flex items-center justify-center gap-2"
               onClick={() => setOpen(false)}
             >
-              Join the Alliance
+              Join GWAK
               <ChevronRight size={16} />
             </a>
           </nav>

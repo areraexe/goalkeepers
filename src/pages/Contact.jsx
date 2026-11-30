@@ -81,7 +81,7 @@ export default function Contact() {
               Contact
               <br />
               <span className="bg-linear-to-r from-orange-400 via-red-400 to-orange-400 bg-clip-text text-transparent">
-                Goalkeepers Alliance
+                Goalkeepers Welfare Association Kenya (GWAK)
               </span>
             </h1>
             

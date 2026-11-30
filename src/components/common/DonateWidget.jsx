@@ -47,7 +47,7 @@ export default function DonateWidget() {
       {/* Floating Donate Button */}
       <button
         onClick={() => setOpen(true)}
-        aria-label="Donate to Goalkeepers Alliance"
+        aria-label="Donate to Goalkeepers Welfare Association Kenya (GWAK)"
         className="fixed bottom-6 right-6 z-50 group flex items-center gap-2 bg-linear-to-r from-orange-500 to-red-500 text-white pl-4 pr-5 py-4 rounded-full shadow-2xl shadow-orange-500/40 hover:shadow-orange-500/60 hover:scale-105 transition-all duration-300"
       >
         <span className="absolute inset-0 rounded-full bg-orange-500 animate-ping opacity-20"></span>
@@ -88,7 +88,7 @@ export default function DonateWidget() {
                 </div>
                 <div>
                   <h2 id="donate-modal-title" className="text-white font-black text-xl leading-tight">
-                    Support the Alliance
+                    Support GWAK
                   </h2>
                   <p className="text-orange-500/70 text-xs font-semibold tracking-wider uppercase mt-1">
                     Every contribution counts

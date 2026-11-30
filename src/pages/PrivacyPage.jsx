@@ -131,7 +131,7 @@ export default function PrivacyPolicy() {
             </h1>
             
             <p className="text-gray-400 text-lg max-w-3xl mx-auto">
-              Your privacy and data security are fundamental to everything we do at Goalkeepers Alliance Kenya. 
+              Your privacy and data security are fundamental to everything we do at Goalkeepers Welfare Association Kenya (GWAK). 
               This policy explains how we collect, use, and protect your information.
             </p>
 
@@ -182,7 +182,7 @@ export default function PrivacyPolicy() {
                 
                 <div className="space-y-4 text-gray-300 leading-relaxed">
                   <p>
-                    Welcome to Goalkeepers Alliance Kenya. We are committed to protecting your personal information 
+                    Welcome to Goalkeepers Welfare Association Kenya (GWAK). We are committed to protecting your personal information 
                     and your right to privacy. This Privacy Policy describes how we collect, use, store, and share 
                     your information when you use our platform.
                   </p>

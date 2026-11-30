@@ -79,14 +79,14 @@ export default function AboutAllianceKenya() {
       name: "Fredrick Otinda",
       role: "Professional Goalkeeper - Posta Rangers",
       image: "/fredrick.png",
-      quote: "The Alliance transformed my career. Their training programs and analytics helped me understand my game at a deeper level. Now I'm playing in the Premier League.",
+      quote: "GWAK transformed my career. Their training programs and analytics helped me understand my game at a deeper level. Now I'm playing in the Premier League.",
       rating: 5
     },
     {
       name: "Humphrey Katasi",
       role: "Professional Goalkeeper - AFC Leopards",
       image: "/humphrey_katasi.jpeg",
-      quote: "As a young female goalkeeper, finding proper training was difficult. The Alliance gave me the platform, support, and opportunities I needed to shine.",
+      quote: "As a young female goalkeeper, finding proper training was difficult. GWAK gave me the platform, support, and opportunities I needed to shine.",
       rating: 5
     },
     {
@@ -133,7 +133,7 @@ export default function AboutAllianceKenya() {
           <div className="text-center space-y-8">
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-orange-500/10 border border-orange-500/30 rounded-full">
               <Shield className="text-orange-500" size={20} />
-              <span className="text-orange-400 text-sm font-bold">Goalkeepers Alliance Kenya</span>
+              <span className="text-orange-400 text-sm font-bold">Goalkeepers Welfare Association Kenya (GWAK)</span>
             </div>
             
             <h1 className="text-5xl lg:text-7xl font-black leading-tight">
@@ -153,7 +153,7 @@ export default function AboutAllianceKenya() {
 
             <div className="flex flex-wrap justify-center gap-4">
               <button className="group px-8 py-4 bg-linear-to-r from-orange-500 to-red-500 text-white rounded-xl font-black hover:shadow-2xl hover:shadow-orange-500/50 transition-all duration-300 hover:scale-105 flex items-center gap-2">
-                <span>Join the Alliance</span>
+                <span>Join GWAK</span>
                 <ChevronRight size={20} className="group-hover:translate-x-1 transition-transform" />
               </button>
               <button className="px-8 py-4 bg-slate-900 text-white rounded-xl font-bold border border-orange-500/20 hover:border-orange-500/50 transition-all">
@@ -438,7 +438,7 @@ export default function AboutAllianceKenya() {
           
           <div className="flex flex-wrap justify-center gap-4">
             <button className="group px-10 py-5 bg-linear-to-r from-orange-500 to-red-500 text-white rounded-xl font-black text-lg hover:shadow-2xl hover:shadow-orange-500/50 transition-all duration-300 hover:scale-105 flex items-center gap-3">
-              <span>Join the Alliance</span>
+              <span>Join GWAK</span>
               <ChevronRight size={24} className="group-hover:translate-x-1 transition-transform" />
             </button>
             <button className="px-10 py-5 bg-slate-900 text-white rounded-xl font-bold text-lg border border-orange-500/20 hover:border-orange-500/50 transition-all flex items-center gap-3">
